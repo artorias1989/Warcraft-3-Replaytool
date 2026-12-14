@@ -1,3 +1,3 @@
-Without the Exe you need Python to run the Tool or Create the Exe with the BAT-File, it will create a Folder in your Desktop.(To create the exe that, put all 3 files in a folder and start the BAT-File)
+Without the EXE: you need the programming language "Python" and than put all the files "WC3-Replaytool.pyw, WC3-Replaytool_IconCache.rar, WC3-Replaytool_GameData.json, WC3-Replaytool_Prices.json, WC3-Replaytool.ico" in one folder and start "WC3-Replaytool.pyw"
 
-if you want the the Exe with all Icons already set up Check or import the icons from the File itself: https://drive.google.com/file/d/1xHQyTdmrwDEG54szPICGfpxPsvGMLM-T/view. If you have the tool open, you can import the icons via settings
+If you dont have or want Python, you can create with the EXE-BAT an EXE-File to start the tool, just do the mentioned above with the BAT-File ofcourse and start the BAT-File. It will Create a Desktop-Folder with all you need.
