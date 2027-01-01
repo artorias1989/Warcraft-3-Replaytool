@@ -1,4 +1,4 @@
-Different possibilities to use the Tool
+Different ways to use the Tool
 
 
 1. Use Exe-File i did, put the data "WC3-Replaytool.exe, WC3-Replaytool_IconCache.rar(extract it before), WC3-Replaytool_GameData.json, WC3-Replaytool_Prices.json, WC3-Replaytool.ico" in a Folder and start the exe.
